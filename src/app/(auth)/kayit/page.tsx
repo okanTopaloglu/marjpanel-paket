@@ -8,6 +8,7 @@ export const metadata: Metadata = {
   // Kök şablon markayı ekler; burada yalnız sayfa adı.
   title: "Kayıt",
   description: "Şirketinizi paket paneline kaydedin.",
+  robots: { index: false, follow: true },
 };
 
 /**
